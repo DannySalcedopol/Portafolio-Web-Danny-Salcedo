@@ -6,7 +6,7 @@ import web6 from "../../assets/web6.png"
 
 const Projects = () => {
   return (
-    <section className="projects">
+    <section className="projects" id="project">
         <h2 className="projects__title">Proyectos</h2>
         <div className="projects__content">
             <div className="projects__target">
